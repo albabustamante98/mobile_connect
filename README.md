@@ -12,7 +12,7 @@
 
 Proyecto del módulo **Programación Multimedia y Dispositivos Móviles** (2.º DAM) · Calificación: **10** ⭐
 
-<img src="media/demo.gif" alt="Demostración de Mobile Connect: registrar entregas, deslizar para entregar y sincronizar con el servidor" width="280">
+<img src="demo.gif" alt="Demostración de Mobile Connect: registrar entregas, deslizar para entregar y sincronizar con el servidor" width="280">
 
 <sub>Una jornada completa: registrar entregas, entregarlas deslizando, aviso por SMS y sincronización con el servidor.</sub>
 
@@ -58,14 +58,14 @@ El diseño es propio: efecto cristal (*glassmorphism*) sobre un degradado coral 
 <div align="center">
 <table>
   <tr>
-    <td align="center"><img src="media/01-nueva-entrega.png" width="200"><br><sub>Registrar una entrega</sub></td>
-    <td align="center"><img src="media/02-entrega-guardada.png" width="200"><br><sub>Entrega guardada en el móvil</sub></td>
-    <td align="center"><img src="media/03-lista-pendientes.png" width="200"><br><sub>Inicio de la jornada: 5 pendientes</sub></td>
+    <td align="center"><img src="01-nueva-entrega.png" width="200"><br><sub>Registrar una entrega</sub></td>
+    <td align="center"><img src="02-entrega-guardada.png" width="200"><br><sub>Entrega guardada en el móvil</sub></td>
+    <td align="center"><img src="03-lista-pendientes.png" width="200"><br><sub>Inicio de la jornada: 5 pendientes</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="media/04-jornada-en-curso.png" width="200"><br><sub>Deslizar para entregar y aviso por SMS</sub></td>
-    <td align="center"><img src="media/05-todo-entregado.png" width="200"><br><sub>Jornada completada y sincronizada</sub></td>
-    <td align="center"><img src="media/06-nueva-jornada.png" width="200"><br><sub>Empezar una jornada nueva</sub></td>
+    <td align="center"><img src="04-jornada-en-curso.png" width="200"><br><sub>Deslizar para entregar y aviso por SMS</sub></td>
+    <td align="center"><img src="05-todo-entregado.png" width="200"><br><sub>Jornada completada y sincronizada</sub></td>
+    <td align="center"><img src="06-nueva-jornada.png" width="200"><br><sub>Empezar una jornada nueva</sub></td>
   </tr>
 </table>
 
