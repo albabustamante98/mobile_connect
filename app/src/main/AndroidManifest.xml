@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- el móvil puede no tener sim (tablets), así la app se instala igual -->
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false" />
+
+    <!-- permiso para mandar el sms de confirmación al cliente -->
+    <uses-permission android:name="android.permission.SEND_SMS" />
+
+    <!-- para saber si hay internet (permiso normal, no hay que pedirlo al usuario) -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- para mandar las entregas al servidor (permiso normal) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- desde android 17 hace falta para conectar con equipos de la red local -->
+    <!-- (el servidor de pruebas en 10.0.2.2 es red local) -->
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
+
+    <!-- networkSecurityConfig: solo deja http sin cifrar para 10.0.2.2 y 127.0.0.1 (servidor de pruebas) -->
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MobileConnect">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.MobileConnect"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- recibe si el sms se ha enviado o no, solo lo usa esta app -->
+        <receiver
+            android:name=".data.SmsSentReceiver"
+            android:exported="false" />
+    </application>
+
+</manifest>
