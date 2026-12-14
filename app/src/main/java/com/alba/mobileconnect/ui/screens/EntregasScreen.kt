@@ -45,9 +45,9 @@ import kotlin.math.roundToInt
 // datos de prueba para ver la pantalla en el preview
 val entregasDeEjemplo = listOf(
     Entrega(destinatario = "Lucía Pérez", telefono = "5556", direccion = "C/ Mayor 12"),
-    Entrega(destinatario = "Ana Ruiz", telefono = "600123456", direccion = "C/ Luna 7"),
+    Entrega(destinatario = "Ana Ruiz", telefono = "5554", direccion = "C/ Luna 7"),
     Entrega(
-        destinatario = "Marcos Gil", telefono = "611222333", direccion = "Av. Sol 4",
+        destinatario = "Marcos Gil", telefono = "5556", direccion = "Av. Sol 4",
         entregada = true, version = 2
     )
 )
